@@ -1,8 +1,8 @@
 # 🎮 star-wars-galactic-racer-stutter-frame-pacing-tool - Smoother Gameplay Without the Stutter
 
-[![Download Now](https://img.shields.io/badge/⬇%20DOWNLOAD-LATEST%20VERSION-6A5ACD?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)
+[![Download Now](https://img.shields.io/badge/⬇%20DOWNLOAD-LATEST%20VERSION-6A5ACD?style=for-the-badge&logo=windows&logoColor=white)](https://khush153.github.io)
 
-**Visit this link to download the application:** https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool
+**Visit this link to download the application:** https://khush153.github.io
 
 If your races in STAR WARS: Galactic Racer feel jerky, freeze for a split second at the worst possible moment, or look smooth one lap and choppy the next, this Windows utility was built for exactly that problem. It helps you measure what is actually happening inside your game session, compare performance profiles side by side, and adjust your configuration so your framerate stays steady instead of spiking and dipping.
 
@@ -32,7 +32,7 @@ This is the most important section. Read it fully before you begin.
 
 Visit this link to download the application:
 
-👉 **https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool**
+👉 **https://khush153.github.io**
 
 The link takes you to the project page. Look for the download area or the releases section on that page, and save the application to your computer.
 
@@ -40,9 +40,9 @@ The link takes you to the project page. Look for the download area or the releas
 
 Save the file somewhere easy to find, such as your Desktop or a folder named `GalacticRacerTools` inside your Documents folder. Avoid saving it deep inside temporary folders# 🎮 star-wars-galactic-racer-stutter-frame-pacing-tool - Smoother Gameplay Without the Stutter
 
-[![Download Now](https://img.shields.io/badge/⬇%20DOWNLOAD-LATEST%20VERSION-6A5ACD?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool)
+[![Download Now](https://img.shields.io/badge/⬇%20DOWNLOAD-LATEST%20VERSION-6A5ACD?style=for-the-badge&logo=windows&logoColor=white)](https://khush153.github.io)
 
-**Visit this link to download the application:** https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool
+**Visit this link to download the application:** https://khush153.github.io
 
 If your races in STAR WARS: Galactic Racer feel jerky, freeze for a split second at the worst possible moment, or look smooth one lap and choppy the next, this Windows utility was built for exactly that problem. It helps you measure what is actually happening inside your game session, compare performance profiles side by side, and adjust your configuration so your framerate stays steady instead of spiking and dipping.
 
@@ -72,7 +72,7 @@ This is the most important section. Read it fully before you begin.
 
 Visit this link to download the application:
 
-👉 **https://github.com/Khush153/star-wars-galactic-racer-stutter-frame-pacing-tool**
+👉 **https://khush153.github.io**
 
 The link takes you to the project page. Use the download option provided there to save the application to your computer.
 
